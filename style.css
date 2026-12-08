@@ -1,3 +1,15 @@
+/* Hides screens that are not currently active */
+.hidden {
+  display: none;
+}
+
+/* Stacks choice buttons vertically with spacing */
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
 /* Basic page layout and font */
 body {
   font-family: Arial, sans-serif;
