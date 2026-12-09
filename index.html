@@ -44,5 +44,47 @@
       <button id="meanBtn">Ignore them and say "This seat is taken."</button>
     </div>
   </div>
+
+  <!-- Consequence Screen Container (starts hidden) -->
+  <div id="consequenceScreen" class="screen hidden">
+    <!-- Outcome Heading (updated by JavaScript) -->
+    <h2 id="outcomeTitle">Consequence</h2>
+
+    <!-- SVG Stickmen Scene -->
+    <svg id="stickmanScene" width="320" height="160" viewBox="0 0 320 160">
+      <!-- Player Stickman (Left) -->
+      <circle cx="80" cy="40" r="20" stroke="#2b7a78" stroke-width="3" fill="none" />
+      <circle cx="73" cy="35" r="2" fill="#2b7a78" />
+      <circle cx="87" cy="35" r="2" fill="#2b7a78" />
+      <!-- Player Smile -->
+      <path d="M 73 45 Q 80 52 87 45" stroke="#2b7a78" stroke-width="2.5" fill="none" />
+      <!-- Player Body, Arms, Legs -->
+      <line x1="80" y1="60" x2="80" y2="110" stroke="#2b7a78" stroke-width="3" />
+      <line x1="55" y1="80" x2="105" y2="80" stroke="#2b7a78" stroke-width="3" />
+      <line x1="80" y1="110" x2="60" y2="145" stroke="#2b7a78" stroke-width="3" />
+      <line x1="80" y1="110" x2="100" y2="145" stroke="#2b7a78" stroke-width="3" />
+
+      <!-- New Student Stickman (Right) -->
+      <circle cx="240" cy="40" r="20" stroke="#e63946" stroke-width="3" fill="none" />
+      <circle cx="233" cy="35" r="2" fill="#e63946" />
+      <circle cx="247" cy="35" r="2" fill="#e63946" />
+      <!-- New Student Mouth (changes between smile and frown) -->
+      <path id="studentMouth" d="M 233 45 Q 240 52 247 45" stroke="#e63946" stroke-width="2.5" fill="none" />
+      <!-- New Student Body, Arms, Legs -->
+      <line x1="240" y1="60" x2="240" y2="110" stroke="#e63946" stroke-width="3" />
+      <line x1="215" y1="80" x2="265" y2="80" stroke="#e63946" stroke-width="3" />
+      <line x1="240" y1="110" x2="220" y2="145" stroke="#e63946" stroke-width="3" />
+      <line x1="240" y1="110" x2="260" y2="145" stroke="#e63946" stroke-width="3" />
+    </svg>
+
+    <!-- Dialogue / Consequence Text (updated by JavaScript) -->
+    <p id="outcomeText"></p>
+
+    <!-- Final Lesson / Takeaway Message (updated by JavaScript) -->
+    <p id="lessonText" class="lesson-box"></p>
+
+    <!-- Play Again Button -->
+    <button id="restartBtn">Play Again</button>
+  </div>
 </body>
 </html>

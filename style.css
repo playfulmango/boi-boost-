@@ -47,3 +47,20 @@ button {
 button:hover {
   background-color: #205c5a;
 }
+/* Centers and frames the SVG stickman scene */
+#stickmanScene {
+  display: block;
+  margin: 15px auto;
+  background-color: #f9fbfc;
+  border-radius: 10px;
+  border: 1px solid #dce4ec;
+}
+
+/* Highlights the final belonging takeaway lesson */
+.lesson-box {
+  background-color: #eef6f6;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #17252a;
+}
