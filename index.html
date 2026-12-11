@@ -26,22 +26,30 @@
     <!-- Game Description -->
     <p>Learn how your everyday choices affect whether others feel included and like they belong.</p>
 
+    <!-- Label and Dropdown Menu to Choose a Scenario -->
+    <label for="scenarioSelect">Choose a school scenario:</label>
+    <select id="scenarioSelect">
+      <option value="0">1. Lunchtime in the Cafeteria</option>
+      <option value="1">2. Group Project in Science Class</option>
+      <option value="2">3. Pickup Game During Gym</option>
+    </select>
+
     <!-- Start Button -->
     <button id="startBtn">Start</button>
   </div>
 
   <!-- Scenario Screen Container (starts hidden) -->
   <div id="scenarioScreen" class="screen hidden">
-    <!-- Scenario Heading -->
-    <h2>Lunchtime in the Cafeteria</h2>
+    <!-- Scenario Heading (updated by JavaScript) -->
+    <h2 id="scenarioTitle">Scenario Title</h2>
 
-    <!-- Realistic School Scenario Description -->
-    <p>A new student just transferred to your school and is sitting alone at the edge of the lunch table. Remember: your actions will have consequences.</p>
+    <!-- Realistic School Scenario Description (updated by JavaScript) -->
+    <p id="scenarioDesc">Scenario description goes here.</p>
 
-    <!-- Player Choices -->
+    <!-- Player Choices (button text updated by JavaScript) -->
     <div class="choices">
-      <button id="niceBtn">Invite them to sit with you and say "You belong here!"</button>
-      <button id="meanBtn">Ignore them and say "This seat is taken."</button>
+      <button id="niceBtn">Inclusive Choice</button>
+      <button id="meanBtn">Excluding Choice</button>
     </div>
   </div>
 
