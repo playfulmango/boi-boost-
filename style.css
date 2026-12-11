@@ -1,84 +1,152 @@
-/* Hides screens that are not currently active */
+/* Overall page background and typography */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e0f2f1 0%, #f4f7f9 100%);
+  color: #17252a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Main card container with smooth entrance animation */
+.screen {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 520px;
+  padding: 36px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(23, 37, 42, 0.1);
+  text-align: center;
+  animation: fadeSlideIn 0.35s ease-out;
+}
+
+/* Keyframe animation for smooth fade and upward slide */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hides inactive screens */
 .hidden {
   display: none;
 }
 
-/* Stacks choice buttons vertically with spacing */
+/* Headings and paragraph spacing */
+h1, h2 {
+  color: #17252a;
+  margin-top: 0;
+}
+
+p {
+  line-height: 1.6;
+  color: #3a5056;
+  font-size: 16px;
+}
+
+/* Scenario selection label and dropdown styling */
+label {
+  display: block;
+  margin-top: 20px;
+  font-weight: 600;
+  color: #17252a;
+  text-align: left;
+}
+
+select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 2px solid #2b7a78;
+  background-color: #f9fbfc;
+  color: #17252a;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+select:focus {
+  outline: none;
+  border-color: #17252a;
+  box-shadow: 0 0 0 3px rgba(43, 122, 120, 0.2);
+}
+
+/* Base button styling with smooth hover and press transitions */
+button {
+  background-color: #2b7a78;
+  color: #ffffff;
+  border: none;
+  padding: 14px 24px;
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 10px rgba(43, 122, 120, 0.2);
+}
+
+button:hover {
+  background-color: #205c5a;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(43, 122, 120, 0.28);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Stacks choice buttons vertically */
 .choices {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  margin-top: 20px;
-}
-/* Basic page layout and font */
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f7f9;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-  margin: 0;
+  gap: 12px;
+  margin-top: 24px;
 }
 
-/* Styles the screen box */
-.screen {
-  background-color: white;
-  padding: 40px;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  text-align: center;
-  max-width: 500px;
+.choices button {
+  margin-top: 0;
+  width: 100%;
 }
 
-/* Styles the buttons */
-button {
-  background-color: #2b7a78;
-  color: white;
-  border: none;
-  padding: 12px 24px;
-  font-size: 16px;
-  border-radius: 8px;
-  cursor: pointer;
-  margin-top: 15px;
+/* Distinct warm neutral tone for the excluding choice button */
+#meanBtn {
+  background-color: #5c6b73;
+  box-shadow: 0 4px 10px rgba(92, 107, 115, 0.2);
 }
 
-/* Darkens button when hovered */
-button:hover {
-  background-color: #205c5a;
+#meanBtn:hover {
+  background-color: #465359;
+  box-shadow: 0 6px 14px rgba(92, 107, 115, 0.28);
 }
+
 /* Centers and frames the SVG stickman scene */
 #stickmanScene {
   display: block;
-  margin: 15px auto;
+  margin: 18px auto;
   background-color: #f9fbfc;
-  border-radius: 10px;
+  border-radius: 12px;
   border: 1px solid #dce4ec;
 }
 
 /* Highlights the final belonging takeaway lesson */
 .lesson-box {
   background-color: #eef6f6;
-  padding: 12px;
-  border-radius: 8px;
-  font-weight: bold;
+  padding: 14px;
+  border-radius: 10px;
+  border-left: 4px solid #2b7a78;
+  font-weight: 600;
   color: #17252a;
-}
-/* Styles the scenario selection label and dropdown menu */
-label {
-  display: block;
-  margin-top: 15px;
-  font-weight: bold;
-  color: #17252a;
-}
-
-select {
-  display: block;
-  width: 100%;
-  padding: 10px;
-  margin-top: 8px;
-  font-size: 16px;
-  border-radius: 8px;
-  border: 1px solid #2b7a78;
-  background-color: #ffffff;
+  text-align: left;
 }
